@@ -84,7 +84,15 @@ Questa repository contiene tutte le informazioni ed i materiali per coloro che d
 > WIP
 
 ### [06] - Approccio a oggetti
-### [07] - Metodi speciali
+* Introduzione al paradigma OOP
+* Classi e oggetti
+* Proprietà della OOP
+
+### [07] - La specifica UML
+* Rappresentazione standard di una classe
+* Sintassi della visibilità
+* Relazioni fra classi.
+
 ### [08] - Ereditarietà
 ### [09] - Enumerazioni
 ### [10] - Eccezioni

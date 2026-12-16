@@ -160,28 +160,32 @@ else:
 Un **programma a menu** è un programma che esegue continuamente senza mai terminare, restando in attesa di un comando da parte dell'utente. In base al comando inserito il programma può eseguire istruzioni oppure terminare.
 
 Per implementare i programmi a menu si utilizzano le seguenti componenti:
+* Un ciclo `while True` che ripete il menu all'infinito
 * Una variabile `comando` che contiene il comando inserito dall'utente
-* Un ciclo `while` che verifica l'eventuale condizione di uscita
 * Un `if...elif` oppure un `match case` per eseguire istruzioni in base al comando inserito
+* Un'istruzione `break` che interrompe il ciclo quando l'utente sceglie di uscire
 
-Il codice seguente mostra un esempio di programma a menu:
+Il codice seguente mostra un esempio di programma a menu realizzato con `if/elif/else`:
 
 ```python
 
-# Stampe per informare l'utente sui comandi disponibili
-print("Comandi:")
-print("0) Uscita")
-print("1) Primo comando")
-print("2) Secondo comando")
+# Ciclo infinito: il programma termina solo con il break
+while True:
 
-# Primo input del comando
-comando = int(input("Inserire un comando: "))
+    # Stampe per informare l'utente sui comandi disponibili
+    print("Comandi:")
+    print("\t0) Uscita")
+    print("\t1) Primo comando")
+    print("\t2) Secondo comando")
 
-# Fino a quando non devo uscire... (esco quando comando == 0)
-while comando != 0:
+    # Input del comando
+    comando = int(input("Inserire un comando: "))
 
     # Controlli sul comando
-    if comando == 1:
+    if comando == 0:
+        # Comando di uscita: interrompo il ciclo
+        break
+    elif comando == 1:
         # [Codice del comando 1]
         print("Eseguito comando 1")
     elif comando == 2:
@@ -189,15 +193,39 @@ while comando != 0:
         print("Eseguito comando 2")
     else:
         print("Comando sconosciuto")
-    
+
+print("Fine programma")
+```
+
+Lo stesso programma può essere realizzato utilizzando `match case`:
+
+```python
+
+# Ciclo infinito: il programma termina solo con il break
+while True:
+
     # Stampe per informare l'utente sui comandi disponibili
     print("Comandi:")
     print("\t0) Uscita")
     print("\t1) Primo comando")
     print("\t2) Secondo comando")
 
-    # Primo input del comando
+    # Input del comando
     comando = int(input("Inserire un comando: "))
+
+    # Controlli sul comando
+    match comando:
+        case 0:
+            # Comando di uscita: interrompo il ciclo
+            break
+        case 1:
+            # [Codice del comando 1]
+            print("Eseguito comando 1")
+        case 2:
+            # [Codice del comando 2]
+            print("Eseguito comando 2")
+        case _:
+            print("Comando sconosciuto")
 
 print("Fine programma")
 ```
