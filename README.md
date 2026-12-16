@@ -68,8 +68,6 @@ Questa repository contiene tutte le informazioni ed i materiali per coloro che d
 * Dictionary e metodi associati
 * Set e metodi associati
 
-
-
 ### [05] - *File di testo e directory*
 
 > [Materiali](./Lezioni/base/05-file.md) |
