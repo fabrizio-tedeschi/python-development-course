@@ -8,8 +8,9 @@ Chiedere in input i valori `R` e `C` forzando che siano positivi. Chiedere poi a
 
 Esempio con R = 2, C = 3 e input 1 2 3 4 5 6:
 ```
-1 2 3
-4 5 6
+M:
+[1, 2, 3]
+[4, 5, 6]
 ```
 
 ### inizializzazioni.py
@@ -25,9 +26,10 @@ Chiedere in input i valori `R` e `C` forzando che siano positivi. Successivament
  
 Esempio con R = 3, C = 4:
 ```
-1 0 1 0
-0 1 0 1
-1 0 1 0
+S:
+[1, 0, 1, 0]
+[0, 1, 0, 1]
+[1, 0, 1, 0]
 ```
 
 ## Operazioni su righe e colonne
@@ -114,8 +116,13 @@ Leggere da input due matrici `A` e `B`, entrambe di dimensioni `R x C` scelte da
  
 Esempio:
 ```
-A = [[1, 2], [3, 4]]      B = [[10, 20], [30, 40]]
-S = [[11, 22], [33, 44]]
+A:          B:
+[1, 2]      [10, 20]
+[3, 4]      [30, 40]
+
+S:
+[11, 22]
+[33, 44]
 ```
 
 ## Esercizi generici
@@ -128,8 +135,14 @@ Chiedere in input i valori `R` e `C` forzando che siano positivi e generare la m
  
 *Esempio:*
 ```
-M = [[1, 2, 3], [4, 5, 6]]
-T = [[1, 4], [2, 5], [3, 6]]
+M:
+[1, 2, 3]
+[4, 5, 6]
+
+T:
+[1, 4]
+[2, 5]
+[3, 6]
 ```
 
 ### speciali.py
