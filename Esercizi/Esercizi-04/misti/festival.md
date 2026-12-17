@@ -10,14 +10,14 @@ Inizialmente i pagamenti sono raccolti in una **lista di tuple**. Ogni tupla ha 
 
 Scrivere un programma che esegua le seguenti operazioni:
 
-### 1. Registrazione dei i pagamenti
+#### 1. Registrazione dei i pagamenti
 
 Il programma genera una lista di 10 tuple nel seguente modo:
 - Il nome di ogni visitatore viene chiesto in input all'utente controllando che non sia una stringa vuota e trasformandolo tutto in minuscolo.
 - L'importo viene calcolato casualmente come numero decimale fra 0 e 150 0(arrotondato a due cifre decimali)
 - L'area viene scelta casualmente fra `["ristoro", "concerti", "merch"]`
 
-### 2. Calcolo dell'incasso 
+#### 2. Calcolo dell'incasso 
 
 Per ogni pagamento calcolare e stampare l'importo effettivamente incassato, applicando una riduzione come descritto di seguito:
 
@@ -28,13 +28,13 @@ Le due riduzioni **non si sommano**: quando spettano entrambe, si applica solo q
 
 Salvare inoltre in una variabile `"incasso_totale"` la somma di tutti gli importi effettivamente incassati appena calcolati e stamparla.
 
-### 3. Riepilogo per area
+#### 3. Riepilogo per area
 
 All'interno di un dizionario chiamato `riepilogo_aree` inserire la somma degli importi spesi per ciascuna area. Le chiavi sono i nomi delle varie aree, i valori sono le somnme dei rispettivi importi per ciascuna area.
 
 Stampare il dizionario.
 
-### 4. Riepilogo per visitatore 
+#### 4. Riepilogo per visitatore 
 
 Costruire un dizionario chiamato `riepilogo_visitatori` che associ a ciascun visitatore la somma di tutti i suoi importi spesi.
 

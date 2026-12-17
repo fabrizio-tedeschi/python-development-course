@@ -11,7 +11,7 @@ Tutti i risultati sono raccolti in una lista.
 
 Si scriva un **programma a menu** che permetta di svolgere le seguenti operazioni:
 
-### 1. Registrare un risultato
+#### 1. Registrare un risultato
 
 Il programma deve chiedere quanti risultati l'utente desidera inserire (`n`) e poi avviare l'inserimento di `n` risultati nella lista.
 
@@ -19,7 +19,7 @@ Il programma deve chiedere quanti risultati l'utente desidera inserire (`n`) e p
 - Anche una disciplina diversa da quelle previste deve essere segnalata e richiesta nuovamente.
 - Inizialmente il bonus ha sempre valore `False`.
 
-### 2. Applicare il bonus
+#### 2. Applicare il bonus
 
 Ogni risultato riceve un bonus e viene perciò maggiorato come segue:
 
@@ -30,10 +30,10 @@ I due bonus **non si sommano**: quando ne spettano due, vale solo quello **più 
 
 Dopo aver applicato la maggiorazione, si ricordi di impostare a `True` il valore di `"bonus"`
 
-### 3. Totale di ogni squadra
+#### 3. Totale di ogni squadra
 
 Partendo dai punteggi finali, ricavare un dizionario che associ al nome di **ciascuna squadra** la **somma di tutti i suoi punteggi**.
 
-### 4. Squadre qualificate
+#### 4. Squadre qualificate
 
 L'utente digita da tastiera una **soglia di qualificazione**. Il programma produce due elenchi di coppie *(nome squadra, totale)* che comprendono rispettivamente le squadre qualificate e le squadre escluse.
