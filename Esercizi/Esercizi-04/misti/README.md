@@ -145,3 +145,17 @@ temperature = {
 * `medie_giornaliere`: accetta i dati contenuti in `temperature` e, per ogni giorno, stampa il nome del giorno e la media delle sue temperature.
 * `massime_minime`: accetta i dati contenuti in `temperature` e, per ogni giorno, stampa la temperatura massima e la temperatura minima registrate (sottoforma di tupla).
 * `massima_giorno`: accetta i dati contenuti in `temperature` e stampa il nome del giorno in cui si è registrata la temperatura più alta.
+
+## Programmi a menu strutturati
+
+### torneo.py
+
+Si veda il testo dell'esercizio al file [torneo.md](./torneo.md)
+
+### festival.py
+
+Si veda il testo dell'esercizio al file [festival.md](./festival.md)
+
+### ristorante.py
+
+Si veda il testo dell'esercizio al file [ristorante.md](./ristorante.md)
