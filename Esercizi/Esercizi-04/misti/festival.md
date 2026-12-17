@@ -40,7 +40,7 @@ Costruire un dizionario chiamato `riepilogo_visitatori` che associ a ciascun vis
 
 Stampare il dizioanrio.
 
-### 5. Visitatori da premiare
+#### 5. Visitatori da premiare
 
 L'utente digita una **soglia** da tastiera (forzare che sia positiva). 
 
